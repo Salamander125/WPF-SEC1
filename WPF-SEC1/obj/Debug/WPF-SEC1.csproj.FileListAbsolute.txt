@@ -1,0 +1,16 @@
+C:\Users\david\source\repos\WPF-SEC1\WPF-SEC1\bin\Debug\WPF-SEC1.exe.config
+C:\Users\david\source\repos\WPF-SEC1\WPF-SEC1\bin\Debug\WPF-SEC1.exe
+C:\Users\david\source\repos\WPF-SEC1\WPF-SEC1\bin\Debug\WPF-SEC1.pdb
+C:\Users\david\source\repos\WPF-SEC1\WPF-SEC1\obj\Debug\WPF-SEC1.csproj.AssemblyReference.cache
+C:\Users\david\source\repos\WPF-SEC1\WPF-SEC1\obj\Debug\MainWindow.g.cs
+C:\Users\david\source\repos\WPF-SEC1\WPF-SEC1\obj\Debug\App.g.cs
+C:\Users\david\source\repos\WPF-SEC1\WPF-SEC1\obj\Debug\WPF-SEC1_MarkupCompile.cache
+C:\Users\david\source\repos\WPF-SEC1\WPF-SEC1\obj\Debug\WPF-SEC1_MarkupCompile.lref
+C:\Users\david\source\repos\WPF-SEC1\WPF-SEC1\obj\Debug\MainWindow.baml
+C:\Users\david\source\repos\WPF-SEC1\WPF-SEC1\obj\Debug\WPF-SEC1.g.resources
+C:\Users\david\source\repos\WPF-SEC1\WPF-SEC1\obj\Debug\WPF_SEC1.Properties.Resources.resources
+C:\Users\david\source\repos\WPF-SEC1\WPF-SEC1\obj\Debug\WPF-SEC1.csproj.GenerateResource.cache
+C:\Users\david\source\repos\WPF-SEC1\WPF-SEC1\obj\Debug\WPF-SEC1.csproj.CoreCompileInputs.cache
+C:\Users\david\source\repos\WPF-SEC1\WPF-SEC1\obj\Debug\WPF-SEC1.exe
+C:\Users\david\source\repos\WPF-SEC1\WPF-SEC1\obj\Debug\WPF-SEC1.pdb
+C:\Users\david\source\repos\WPF-SEC1\WPF-SEC1\obj\Debug\WPF-SEC1.exe.config
