@@ -5,9 +5,13 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:WPF_SEC1"
         mc:Ignorable="d"
-        Title="WPF-SEC1" Height="450" Width="800">
-    <Grid>
-        <TextBox HorizontalAlignment="Left" Margin="354,179,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="120"/>
-
-    </Grid>
+        Title="Creació Nom" Height="600" Width="520">
+    <StackPanel>
+        <Label Content="Nom"></Label>
+        <TextBox Width="518" Height="30" Text="{Binding Path=nom, Mode=TwoWay}"></TextBox>
+        <Label Content="Cognom"></Label>
+        <TextBox Width="518" Height="30" Text="{Binding Path=cognom, Mode=TwoWay}"></TextBox>
+        <Label Content="Nom Complet"></Label>
+        <TextBox Width="518" Height="30" Text="{Binding Path=nomcomplet, Mode=TwoWay}"></TextBox>
+    </StackPanel>
 </Window>
